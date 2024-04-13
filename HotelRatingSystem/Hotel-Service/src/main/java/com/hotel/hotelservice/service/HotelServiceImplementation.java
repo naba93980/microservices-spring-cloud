@@ -31,7 +31,7 @@ public class HotelServiceImplementation implements HotelService{
 
   @Override
   public Hotel getHotel(Long userId) {
-    return hotelRepositoy.findById(userId).orElseThrow(() -> new ResourceNotFoundException("No such User found"));
+    return hotelRepositoy.findById(userId).orElseThrow(() -> new ResourceNotFoundException("No such Hotel found"));
   }
 
    @Override
